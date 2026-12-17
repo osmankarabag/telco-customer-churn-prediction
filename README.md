@@ -1,4 +1,4 @@
-# Telco Customer Churn Prediction
+<p align="center"><img src="assets/banner.svg" alt="Telco Customer Churn Prediction" width="100%"></p>
 
 Telco musteri kayip (churn) tahmini icin uctan uca makine ogrenmesi projesi.
 
